@@ -1,25 +1,23 @@
-# https---github.com-ZiadtahaM-login
+# Smart Login System
 
-JavaScript
+Three linked pages that practise a sign-up / sign-in flow in plain JavaScript: a login page, a sign-up page, and a home page that only opens for a session the browser remembers.
 
-## Repository status
+## What is in here
 
-This repository is part of Ziad Taha's public portfolio. It may represent a product study, an academic deliverable, or a practical engineering exercise. The current source, commit history, and dependency manifests are the source of truth for implementation status.
+- `index.html` - login.
+- `signup.html` - registration: name, email, password.
+- `home.html` - the page after signing in.
+- `js/login.js`, `js/signup.js`, `js/home.js` - the flow, using `localStorage`.
+- `css/`, `imgs/`, `webfonts/`, `js/bootstrap*.js`, `js/jquery.min.js` - Bootstrap and jQuery, vendored.
 
-| Detail | Value |
-|---|---|
-| Primary language | https://github.com/ZiadtahaM/https---github.com-ZiadtahaM-login |
-| Repository |  |
-| Documentation status | Initial project map added during portfolio quality pass |
+## What it does
 
-## Local development
+Sign-up writes the account into `localStorage`; login checks the email and password against what is stored; `home.html` reads the stored session and sends a visitor back to the login page if there is none.
 
-Inspect the root directory for the project manifest and follow its declared scripts before attempting a build or deployment. Where no manifest is included, preview the source with the smallest appropriate local tool and avoid inferring an unsupported server, database, authentication, payment, or AI integration.
+## What it is not
 
-## Engineering and security notes
+There is no server, no database, and no real authentication: the credentials sit in the browser's `localStorage` in plain text. It is a front-end exercise in form handling and page guards, and it should not be used to protect anything real.
 
-Never commit credentials, user data, runtime configuration, or production tokens. Treat external input as untrusted, validate it at the applicable boundary, and add automated build/test checks before using the repository as a deployment source. For feature work, document the user journey, loading/error/empty states, and a rollback path.
+## Running it
 
-## Portfolio context
-
-This project sits within a wider portfolio of React/TypeScript interfaces, Node.js/NestJS services, Arabic/English product experiments, and 3D web work. See the [profile repository](https://github.com/ZiadtahaM) for a curated entry point.
+Open `index.html`. Use the sign-up page first, then sign in.
